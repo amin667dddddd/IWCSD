@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IWCSD 2.0</title><style>
+:root{color-scheme:dark}body{width:330px;margin:0;padding:16px;background:#151820;color:#eef1f6;font:14px/1.45 system-ui,sans-serif}
+header{display:flex;align-items:center;gap:10px;margin-bottom:12px}.logo{width:38px;height:38px;display:grid;place-items:center;border-radius:11px;background:#24372f;font-size:21px}
+h1{margin:0;font-size:19px}.version{color:#9ca6b5;font-size:11px}.state{display:flex;align-items:center;gap:8px;padding:10px;border:1px solid #343b48;border-radius:10px;background:#1d222c;margin-bottom:12px}
+.dot{width:9px;height:9px;border-radius:50%;background:#858d9a}.dot.on{background:#35c47b;box-shadow:0 0 0 3px #35c47b22}
+button{width:100%;border:0;border-radius:9px;padding:12px;color:#fff;background:#258657;font-weight:750;font-size:14px;cursor:pointer}
+button.off{background:#a43f48}button:disabled{opacity:.55;cursor:wait}.panel{margin-top:12px;padding:10px;border:1px solid #343b48;border-radius:10px;background:#1b2029}
+.stat{display:flex;justify-content:space-between;gap:10px;margin:4px 0;color:#b8c0cc;font-size:12px}.stat b{color:#f1f3f7}
+.help{margin-top:12px;padding-top:10px;border-top:1px solid #343b48;color:#929cab;font-size:11px}
+</style></head><body>
+<header><div class="logo">🖱️</div><div><h1>IWCSD</h1><div class="version">I Want Click SLOW DOWNLOAD · v2.0.0</div></div></header>
+<div class="state"><span id="dot" class="dot"></span><span id="stateText">Checking status…</span></div>
+<button id="toggle" disabled>Loading…</button>
+<div class="panel">
+  <div class="stat"><span>MO2 bridge</span><b id="bridge">Checking…</b></div>
+  <div class="stat"><span>Tracked downloads</span><b id="tracked">0</b></div>
+  <div class="stat"><span>Automatic retry limit</span><b>2 retries</b></div>
+</div>
+<div class="help">Arm once, then IWCSD clicks the regular Slow Download button. If Chrome never starts the download or reports an interruption, it retries automatically. The MO2 companion checks whether the archive reached MO2's Downloads folder. CAPTCHA, login, security checks and manual FOMOD choices stay manual.</div>
+<script src="popup.js"></script></body></html>

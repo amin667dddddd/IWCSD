@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "IWCSD - I Want Click SLOW DOWNLOAD",
+  "version": "2.0.0",
+  "description": "Clicks Nexus Slow Download and tracks/retries downloads with the local MO2 companion.",
+  "permissions": ["storage", "downloads", "alarms", "tabs"],
+  "host_permissions": [
+    "https://www.nexusmods.com/*",
+    "http://127.0.0.1:8765/*",
+    "http://localhost:8765/*"
+  ],
+  "background": {"service_worker": "background.js"},
+  "action": {"default_title": "IWCSD", "default_popup": "popup.html"},
+  "content_scripts": [{
+    "matches": ["https://www.nexusmods.com/*"],
+    "js": ["content.js"],
+    "run_at": "document_idle"
+  }]
+}
